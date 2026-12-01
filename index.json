@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-01T00:00:00.000Z",
   "packages": [
     {
       "id": "bsummary-bible-book-summary",
@@ -877,6 +877,18 @@
       "code": "vAIC",
       "shortName": "AIC",
       "fullName": "vAIC"
+    },
+    {
+      "id": "vtheodia-theodia-bible-verse-commentary",
+      "type": "commentary",
+      "path": "VTheodia-Theodia-Bible-Verse-Commentary.commentary.zip",
+      "name": "Theodia Bible Verse Commentary",
+      "description": "AI-synthesized verse-by-verse Bible commentary",
+      "version": "1.0.0",
+      "storageName": "vTheodia",
+      "code": "vTheodia",
+      "shortName": "Theodia",
+      "fullName": "Theodia Bible Verse Commentary"
     }
   ]
 }

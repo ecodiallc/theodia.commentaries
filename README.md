@@ -75,6 +75,7 @@
 | Westerlund | Romans |
 | Whedon | Commentary on Complete Bible |
 | ZERR2 | Commentary by E.M. Zerr |
+| vTheodia | Theodia Bible Verse Commentary |
 ### Download Theodia.app
 
 - [App Store](https://apps.apple.com/us/app/theodia/id6783143344)
